@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="euc-kr" ?>
+<XML id="channelrule">
+	<CHANNELRULE id="0" name="novice">
+		<MAP name="Mansion"/>
+		<MAP name="Prison"/>
+		<MAP name="Prison II"/>
+		<MAP name="Station"/>
+		<MAP name="Battle Arena"/>
+		<MAP name="Town"/>
+        <MAP name="Island"/>
+        <MAP name="Garden"/>
+	</CHANNELRULE>
+	<CHANNELRULE id="1" name="rookie">
+		<MAP name="Mansion"/>
+		<MAP name="Prison"/>
+		<MAP name="Prison II"/>
+		<MAP name="Station"/>
+		<MAP name="Battle Arena"/>
+		<MAP name="Town"/>
+		<MAP name="Ruin"/>
+        <MAP name="Island"/>
+        <MAP name="Garden"/>
+	</CHANNELRULE>	
+	<CHANNELRULE id="2" name="mastery">
+		<MAP name="Mansion"/>
+		<MAP name="Prison"/>
+		<MAP name="Prison II"/>
+		<MAP name="Station"/>
+		<MAP name="Battle Arena"/>
+		<MAP name="Town"/>
+		<MAP name="Ruin"/>
+		<MAP name="Dungeon"/>
+        <MAP name="Island"/>
+        <MAP name="Garden"/>
+	</CHANNELRULE>
+	<CHANNELRULE id="3" name="newbie">
+		<MAP name="Mansion"/>
+		<MAP name="Prison"/>
+		<MAP name="Prison II"/>
+		<MAP name="Station"/>
+		<MAP name="Battle Arena"/>
+		<MAP name="Town"/>
+        <MAP name="Island"/>
+        <MAP name="Garden"/>
+	</CHANNELRULE>
+</XML>

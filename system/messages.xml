@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="euc-kr" ?>
+<XML>
+<!-- 클라이언트 에러메시지 관련 -->
+	<MESSAGE cid="500">알림</MESSAGE>
+	<MESSAGE cid="501">건즈를 실행시키기 위해서는 넷마블 건즈 홈페이지에 로그인하시고 서버 리스트에서 들어가고 싶은 서버를 선택해주세요.</MESSAGE>
+
+<!-- 클라이언트 인터페이스 관련 -->
+	<MESSAGE cid="1000">1분후에 신고가능합니다.</MESSAGE>
+	<MESSAGE cid="1001">채팅내용을 신고하였습니다.</MESSAGE>
+	<MESSAGE cid="1002">채팅할 수 없는 권한입니다.</MESSAGE>
+	<MESSAGE cid="1003">$1글자이상 글을 적어야 합니다.</MESSAGE>
+	<MESSAGE cid="1004">명령어 문법이 틀렸습니다.</MESSAGE>
+	<MESSAGE cid="1005">명령어 문법이 틀렸습니다.</MESSAGE>
+	<MESSAGE cid="1006">로비에서만 실행가능합니다.</MESSAGE>
+	<MESSAGE cid="1007">대기방에서만 실행가능합니다.</MESSAGE>
+	<MESSAGE cid="1008">게임에서만 실행가능합니다.</MESSAGE>
+	<MESSAGE cid="1009">취소되었습니다.</MESSAGE>
+	<MESSAGE cid="1010">명령어를 사용할 수 없습니다.</MESSAGE>
+	<MESSAGE cid="1011">스크린샷이 내문서$1 로 저장되었습니다.</MESSAGE>
+	<MESSAGE cid="1012">스크린샷 저장이 실패하였습니다.</MESSAGE>
+	<MESSAGE cid="1013">녹화가 시작되었습니다.</MESSAGE>
+	<MESSAGE cid="1014">녹화가 내문서$1 로 저장되었습니다.</MESSAGE>
+	<MESSAGE cid="1015">녹화 저장이 실패하였습니다.</MESSAGE>
+	<MESSAGE cid="1016">'%s' 님의 강제퇴장에 대한 투표가 시작되었습니다.</MESSAGE>
+	<MESSAGE cid="1017"> 투표에 참여하시려면 찬성 = 'Y'   , 반대 = 'N'</MESSAGE>
+	<MESSAGE cid="1018">추방투표의 대상을 선택하세요</MESSAGE>
+	<MESSAGE cid="1019">[ESC] 취소</MESSAGE>
+	<MESSAGE cid="1020">투표가 가결되었습니다.</MESSAGE>
+	<MESSAGE cid="1021">투표가 부결되었습니다.</MESSAGE>
+	<MESSAGE cid="1022">투표설정이 되어있지 않습니다.</MESSAGE>
+
+	<MESSAGE cid="1105">$1님께서 $2님과 함께 '$3'클랜을 결성하려고 합니다. 동의하십니까?</MESSAGE>
+	<MESSAGE cid="1106">$1님께서 클랜 결성을 거절하였습니다.</MESSAGE>
+	<MESSAGE cid="1107">클랜이 생성되었습니다.</MESSAGE>
+	<MESSAGE cid="1108">클랜이 폐쇄되었습니다. 클랜은 돌아오는 오전 7시에 완전히 폐쇄됩니다.</MESSAGE>
+	<MESSAGE cid="1109">클랜마스터만 실행할 수 있습니다.</MESSAGE>
+	<MESSAGE cid="1110">클랜마스터와 클랜운영자만 실행할 수 있습니다.</MESSAGE>
+	<MESSAGE cid="1111">이미 클랜에 가입되어 있습니다.</MESSAGE>
+	<MESSAGE cid="1112">클랜에 가입되어 있지 않습니다.</MESSAGE>
+	<MESSAGE cid="1113">'$1' 클랜 가입을 동의하십니까?</MESSAGE>
+	<MESSAGE cid="1114">가입자가 거절하였습니다.</MESSAGE>
+	<MESSAGE cid="1115">클랜에 가입되었습니다.</MESSAGE>
+	<MESSAGE cid="1116">클랜에서 탈퇴되었습니다.</MESSAGE>
+	<MESSAGE cid="1117">클랜마스터는 클랜에서 탈퇴할 수 없습니다.</MESSAGE>
+	<MESSAGE cid="1118">클랜에 가입되어 있으면 삭제할 수 없습니다. 클랜에서 탈퇴해주십시오.</MESSAGE>
+	<MESSAGE cid="1119">권한이 변경되었습니다.</MESSAGE>
+	<MESSAGE cid="1120">탈퇴시켰습니다.</MESSAGE>
+	<MESSAGE cid="1121">클랜을 생성하기 위해서는 $1명의 클랜생성멤버를 선택하셔야 합니다.</MESSAGE>
+	<MESSAGE cid="1122">정말로 클랜을 폐쇄시키겠습니까?</MESSAGE>
+	<MESSAGE cid="1123">정말로 클랜에서 탈퇴하시겠습니까?</MESSAGE>
+	<MESSAGE cid="1124">클랜이름이 다릅니다.</MESSAGE>
+	<MESSAGE cid="1125">클랜원 '$1'님께서 접속하였습니다.</MESSAGE>
+
+	<MESSAGE cid="1200">캐쉬아이템을 장비하고있어 삭제할 수 없습니다.</MESSAGE>
+	<MESSAGE cid="1201">캐릭터가 삭제되었습니다.</MESSAGE>
+
+<!-- 로비 UI -->
+	<MESSAGE cid="1301">클랜마스터 : $1, $2명 접속중</MESSAGE>
+	<MESSAGE cid="1302">%d명 대기중</MESSAGE>
+	<MESSAGE cid="1303">클랜에 가입되어있지 않습니다</MESSAGE>
+
+	<MESSAGE cid="1400">동의대기</MESSAGE>
+	<MESSAGE cid="1401">같이 게임할 플레이어가 동의할 동안 기다려주십시오.</MESSAGE>
+	<MESSAGE cid="1402">$1님께서 팀게임에 초대하셨습니다. 동의하십니까?</MESSAGE>
+	<MESSAGE cid="1403">$1님께서 거절하였습니다.</MESSAGE>
+	<MESSAGE cid="1404">$1님께서 취소하였습니다.</MESSAGE>
+	<MESSAGE cid="1405">취소되었습니다.</MESSAGE>
+	<MESSAGE cid="1406">적절한 사람수를 택해야합니다.</MESSAGE>
+
+	<MESSAGE cid="1420">$1님께서 클랜전에 초대하셨습니다. 동의하십니까?</MESSAGE>
+	
+<!-- 클랜전 -->	
+	<MESSAGE cid="1510">'$1' 클랜이 '$2' 클랜에게 승리하여 $3연승으로 기세를 올리고 있습니다.</MESSAGE>
+	<MESSAGE cid="1511">'$1' 클랜이 '$2' 클랜에게 승리하여 $3연승째 행진중입니다.</MESSAGE>
+	<MESSAGE cid="1512">'$1' 클랜이 '$2' 클랜에게 승리하여 거침없이 $3연승을 달리고 있습니다.</MESSAGE>
+	<MESSAGE cid="1513">'$1' 클랜이 '$2' 클랜에게 승리하여 대망의 $3연승에 성공하였습니다.</MESSAGE>
+	<MESSAGE cid="1514">'$1' 클랜이 '$2' 클랜에게 승리하여 $3연승을 이어가고 있습니다.</MESSAGE>
+	<MESSAGE cid="1515">'$1' 클랜이 '$2' 클랜의 $3연승을 저지하였습니다.</MESSAGE>
+	
+	
+<!-- 게임 중 메시지 -->
+	<MESSAGE cid="2000">$1님께서 게임에 참가하셨습니다.</MESSAGE>
+	<MESSAGE cid="2001">$1님께서 게임에서 퇴장하셨습니다.</MESSAGE>
+	<MESSAGE cid="2002">$1님께서 레벨업 하셨습니다.</MESSAGE>
+	<MESSAGE cid="2003">$1님께서 레벨다운 하셨습니다.</MESSAGE>
+	<MESSAGE cid="2004">클랜전 ( %d vs %d )</MESSAGE>
+			
+<!-- 용어 -->
+	<MESSAGE cid="9000"></MESSAGE>
+	<MESSAGE cid="9001">클랜마스터</MESSAGE>
+	<MESSAGE cid="9002">클랜운영자</MESSAGE>
+	<MESSAGE cid="9003">클랜원</MESSAGE>
+
+	<MESSAGE cid="9100">남성</MESSAGE>
+	<MESSAGE cid="9101">여성</MESSAGE>
+	<MESSAGE cid="9102">남</MESSAGE>
+	<MESSAGE cid="9103">여</MESSAGE>
+
+
+<!--
+	<MESSAGE cid=""></MESSAGE>
+-->
+
+<!-- 경고 -->
+	<MESSAGE cid="20000"> 해킹시도가 검출되었습니다. 건즈운영팀은 회원님이 동의하신 약관에 의거해 해킹을 시도하는 유저에 대해 지속적으로 감시및 정보수집을 하고 있으며, 불법적인 행위로 인한 민,형사상의 책임은 전적으로 본인에게 있음을 알려드립니다.</MESSAGE>
+</XML>

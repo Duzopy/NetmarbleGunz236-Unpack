@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="euc-kr"?>
+<XML ID="ChannelList">
+	<Schema xmlns="MaietData" xmlns:dt="MaietDataTypes" />
+	<FRAME item="ChannelListFrame">
+		<FRAMELOOK>DefaultFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>0</X>
+			<Y>150</Y>
+			<W>404</W>
+			<H>395</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>center</HALIGN>
+			<VALIGN>center</VALIGN>
+		</ALIGN>
+		<RESIZABLE>false</RESIZABLE>
+		<VISIBLE>false</VISIBLE>
+		<TEXT>채널 리스트</TEXT>
+	</FRAME>
+	
+	<BUTTON item="ChannelList_Normal" parent="ChannelListFrame">	
+		<BUTTONLOOK>DefaultButtonLook</BUTTONLOOK>
+		<ANCHORS>
+			<LEFT>true</LEFT>
+			<TOP>true</TOP>
+			<RIGHT>true</RIGHT>
+			<BOTTOM>true</BOTTOM>
+		</ANCHORS>
+		<BOUNDS>
+			<X>15</X>
+			<Y>60</Y>
+			<W>80</W>
+			<H>32</H>
+		</BOUNDS>
+		<TEXT>일반</TEXT>
+		<GROUP>ChannelList</GROUP>
+	</BUTTON>
+
+	<BUTTON item="ChannelList_Private" parent="ChannelListFrame">	
+		<BUTTONLOOK>DefaultButtonLook</BUTTONLOOK>
+		<ANCHORS>
+			<LEFT>true</LEFT>
+			<TOP>true</TOP>
+			<RIGHT>true</RIGHT>
+			<BOTTOM>true</BOTTOM>
+		</ANCHORS>
+		<BOUNDS>
+			<X>15</X>
+			<Y>110</Y>
+			<W>80</W>
+			<H>32</H>
+		</BOUNDS>
+		<TEXT>사설</TEXT>
+		<GROUP>ChannelList</GROUP>
+	</BUTTON>
+
+	<BUTTON item="ChannelList_Clan" parent="ChannelListFrame">	
+		<BUTTONLOOK>DefaultButtonLook</BUTTONLOOK>
+		<ANCHORS>
+			<LEFT>true</LEFT>
+			<TOP>true</TOP>
+			<RIGHT>true</RIGHT>
+			<BOTTOM>true</BOTTOM>
+		</ANCHORS>
+		<BOUNDS>
+			<X>15</X>
+			<Y>160</Y>
+			<W>80</W>
+			<H>32</H>
+		</BOUNDS>
+		<TEXT>클랜</TEXT>
+		<GROUP>ChannelList</GROUP>
+	</BUTTON>
+			
+	<LISTBOX item="ChannelList" parent="ChannelListFrame">
+		<LISTBOXLOOK>NullListBoxLook</LISTBOXLOOK>
+		<FONT>굴림9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<ANCHORS>
+			<LEFT>true</LEFT>
+			<TOP>true</TOP>
+			<RIGHT>true</RIGHT>
+			<BOTTOM>true</BOTTOM>
+		</ANCHORS>
+		<BOUNDS>
+			<X>119</X>
+			<Y>60</Y>
+			<W>266</W>
+			<H>226</H>
+		</BOUNDS>
+		<ITEMHEIGHT>20</ITEMHEIGHT>
+		<TEXTALIGN>
+			<!--<HALIGN>center</HALIGN>-->
+			<VALIGN>center</VALIGN>
+		</TEXTALIGN>
+	</LISTBOX>
+	<BUTTON item="ChannelJoin" parent="ChannelListFrame">
+		<BUTTONLOOK>DefaultButtonLook</BUTTONLOOK>
+		<ANCHORS>
+			<LEFT>true</LEFT>
+			<TOP>true</TOP>
+			<RIGHT>true</RIGHT>
+			<BOTTOM>true</BOTTOM>
+		</ANCHORS>
+		<BOUNDS>
+			<X>180</X>
+			<Y>350</Y>
+			<W>100</W>
+			<H>32</H>
+		</BOUNDS>
+		<TEXT>확인(&amp;O)</TEXT>
+		<DEFAULTKEY>ENTER</DEFAULTKEY>
+	</BUTTON>
+	<BUTTON item="ChannelListClose" parent="ChannelListFrame">	
+		<BUTTONLOOK>DefaultButtonLook</BUTTONLOOK>
+		<ANCHORS>
+			<LEFT>true</LEFT>
+			<TOP>true</TOP>
+			<RIGHT>true</RIGHT>
+			<BOTTOM>true</BOTTOM>
+		</ANCHORS>
+		<BOUNDS>
+			<X>285</X>
+			<Y>350</Y>
+			<W>100</W>
+			<H>32</H>
+		</BOUNDS>
+		<TEXT>취소(&amp;C)</TEXT>
+		<DEFAULTKEY>ESC</DEFAULTKEY>
+	</BUTTON>
+	
+	<EDIT item="PrivateChannelInput" parent="ChannelListFrame">
+		<FONT>굴림9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>119</X>
+			<Y>305</Y>
+			<W>170</W>
+			<H>32</H>
+		</BOUNDS>
+		<MAXLENGTH>128</MAXLENGTH>
+		<VISIBLE>false</VISIBLE>
+	</EDIT>
+	<BUTTON item="PrivateChannelEnter" parent="ChannelListFrame">	
+		<BUTTONLOOK>DefaultButtonLook</BUTTONLOOK>
+		<ANCHORS>
+			<LEFT>true</LEFT>
+			<TOP>true</TOP>
+			<RIGHT>true</RIGHT>
+			<BOTTOM>true</BOTTOM>
+		</ANCHORS>
+		<BOUNDS>
+			<X>300</X>
+			<Y>305</Y>
+			<W>89</W>
+			<H>28</H>
+		</BOUNDS>
+		<TEXT>입장</TEXT>
+		<DEFAULTKEY>ESC</DEFAULTKEY>
+		<VISIBLE>false</VISIBLE>
+	</BUTTON>
+
+	<BUTTON item="MyClanChannel" parent="ChannelListFrame">
+		<FONT>굴림9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>119</X>
+			<Y>305</Y>
+			<W>270</W>
+			<H>28</H>
+		</BOUNDS>
+		<TEXT>내 클랜 채널로 이동</TEXT>
+		<VISIBLE>false</VISIBLE>
+	</BUTTON>
+		
+</XML>

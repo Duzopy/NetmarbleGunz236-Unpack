@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="euc-kr"?>
+<XML ID="SelChar">
+	<Schema xmlns="MaietData" xmlns:dt="MaietDataTypes" />
+
+	<FRAME item="112Confirm">
+		<FRAMELOOK>DefaultFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>584</X>
+			<Y>278</Y>
+			<W>300</W>
+			<H>181</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>center</HALIGN>
+			<VALIGN>center</VALIGN>
+		</ALIGN>
+		<RESIZABLE>false</RESIZABLE>
+		<MOVABLE>false</MOVABLE>
+		<TEXT>불량유저 신고</TEXT>
+		<VISIBLE>FALSE</VISIBLE>
+	</FRAME>
+
+	<LABEL item="112_Label" parent="112Confirm">
+		<BOUNDS>
+			<X>19</X>
+			<Y>46</Y>
+			<W>260</W>
+			<H>20</H>
+		</BOUNDS>
+		<TEXT>신고 사유를 10자이상 적어주세요</TEXT>
+	</LABEL>
+	<EDIT item="112_ConfirmEdit" parent="112Confirm">
+		<EDITLOOK>NormalEditLook</EDITLOOK>
+		<BOUNDS>
+			<X>19</X>
+			<Y>92</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>center</HALIGN>
+		</ALIGN>
+	</EDIT>
+	<BUTTON item="112_ConfirmOKButton" parent="112Confirm">
+		<BUTTONLOOK>DefaultButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>76</X>
+			<Y>130</Y>
+			<W>100</W>
+			<H>32</H>
+		</BOUNDS>
+		<TEXT>확인(&amp;O)</TEXT>
+	</BUTTON>
+	<BUTTON item="112_ConfirmCancelButton" parent="112Confirm">
+		<BUTTONLOOK>DefaultButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>181</X>
+			<Y>130</Y>
+			<W>100</W>
+			<H>32</H>
+		</BOUNDS>
+		<DEFAULTKEY>ESC</DEFAULTKEY>
+		<TEXT>취소(&amp;C)</TEXT>
+	</BUTTON>
+
+</XML>

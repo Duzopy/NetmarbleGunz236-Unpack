@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="euc-kr" ?>
+<XML>
+	<NOTIFY id="10">네트워크 초기화에 실패했습니다</NOTIFY>
+	<NOTIFY id="11">네트워크 포트가 이미 사용중입니다</NOTIFY>
+	<NOTIFY id="15">NAT 네트워크 연결설정</NOTIFY>
+	<NOTIFY id="51">사용자를 찾을 수 없습니다</NOTIFY>
+	<NOTIFY id="70">존재하지 않는 캐릭터입니다</NOTIFY>
+	<NOTIFY id="100">스테이지가 이미 존재합니다</NOTIFY>
+	<NOTIFY id="101">존재하지 않는 스테이지입니다</NOTIFY>
+	<NOTIFY id="110">팀의 인원이 모두 찼습니다</NOTIFY>
+	<NOTIFY id="150">채팅방이 생성되었습니다</NOTIFY>
+	<NOTIFY id="151">채팅방 생성에 실패하였습니다</NOTIFY>
+	<NOTIFY id="152">이미 존재하는 채팅방입니다</NOTIFY>
+	<NOTIFY id="153">존재하지 않는 채팅방입니다</NOTIFY>
+	<NOTIFY id="154">참여하고 있는 채팅방이 없습니다</NOTIFY>
+	<NOTIFY id="155">채팅방에 참여할수 없습니다</NOTIFY>
+	<NOTIFY id="156">참여인원이 너무 많습니다</NOTIFY>
+	<NOTIFY id="200">스피드핵 사용으로 판정되었습니다</NOTIFY>
+	<NOTIFY id="201">메모리핵 사용으로 판정되었습니다</NOTIFY>
+	<NOTIFY id="251">이미 친구로 등록되어 있습니다</NOTIFY>
+	<NOTIFY id="252">등록된 친구가 아닙니다</NOTIFY>
+	<NOTIFY id="253">친구목록이 가득 찼습니다</NOTIFY>
+	<NOTIFY id="255">친구로 등록되었습니다</NOTIFY>
+	<NOTIFY id="256">친구에서 해지되었습니다</NOTIFY>
+    <NOTIFY id="301">상대방이 귓말거부 상태입니다</NOTIFY>
+    <NOTIFY id="302">귓말 수신을 거절하였습니다</NOTIFY>
+    <NOTIFY id="311">상대방이 초대거부 상태입니다</NOTIFY>
+    <NOTIFY id="312">초대를 거절하였습니다</NOTIFY>
+</XML>
